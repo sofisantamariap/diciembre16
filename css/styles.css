@@ -20,6 +20,7 @@ body {
     background: var(--cream);
     color: var(--ink);
     font-family: 'DM Sans', sans-serif;
+    text-align: center;
 }
 
 
